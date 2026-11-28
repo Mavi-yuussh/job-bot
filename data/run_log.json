@@ -1,36 +1,31 @@
 {
- "updated": "28 Nov 2026, 10:25 PM IST",
- "updated_iso": "2026-11-28T16:50:29.002831+00:00",
- "new_this_run": 7,
- "minutes": 5.4,
+ "updated": "29 Nov 2026, 04:32 AM IST",
+ "updated_iso": "2026-11-28T22:55:47.248503+00:00",
+ "new_this_run": 26,
+ "minutes": 6.8,
  "sources": {
+  "Naukri (JobSpy)": {
+   "fetched": 357,
+   "kept": 33,
+   "error": ""
+  },
   "Indeed (JobSpy)": {
-   "fetched": 354,
+   "fetched": 352,
    "kept": 10,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 25,
-   "kept": 10,
+   "fetched": 80,
+   "kept": 30,
    "error": "response status code 429 (blocked: use a proxy)"
-  },
-  "Naukri (JobSpy)": {
-   "fetched": 357,
-   "kept": 37,
-   "error": ""
-  },
-  "Google (JobSpy)": {
-   "fetched": 0,
-   "kept": 0,
-   "error": "no job data returned"
   },
   "Himalayas": {
    "fetched": 80,
-   "kept": 22,
+   "kept": 20,
    "error": ""
   },
   "Jobicy": {
-   "fetched": 91,
+   "fetched": 93,
    "kept": 0,
    "error": ""
   },
@@ -45,7 +40,7 @@
    "error": ""
   },
   "Lever careers": {
-   "fetched": 4376,
+   "fetched": 4183,
    "kept": 5,
    "error": ""
   },
@@ -70,7 +65,7 @@
    "error": ""
   },
   "SmartRecruiters careers": {
-   "fetched": 241,
+   "fetched": 238,
    "kept": 0,
    "error": ""
   },
@@ -81,12 +76,12 @@
   }
  },
  "rejected": {
-  "title not SEO/Data": 6898,
-  "location (not NCR / not India-remote)": 220,
-  "older than 7 days": 164,
-  "salary below Rs 55k/month": 27,
-  "asks > 5 yrs": 3,
-  "> 100 applicants": 3
+  "title not SEO/Data": 6743,
+  "location (not NCR / not India-remote)": 207,
+  "older than 7 days": 157,
+  "salary below Rs 55k/month": 25,
+  "> 100 applicants": 8,
+  "asks > 5 yrs": 2
  },
  "fx_usd": 92.96,
  "rules": {
