@@ -1,17 +1,17 @@
 {
- "updated": "28 Nov 2026, 10:18 PM IST",
- "updated_iso": "2026-11-28T16:42:16.125113+00:00",
- "new_this_run": 78,
- "minutes": 6.0,
+ "updated": "28 Nov 2026, 10:25 PM IST",
+ "updated_iso": "2026-11-28T16:50:29.002831+00:00",
+ "new_this_run": 7,
+ "minutes": 5.4,
  "sources": {
   "Indeed (JobSpy)": {
-   "fetched": 353,
-   "kept": 12,
+   "fetched": 354,
+   "kept": 10,
    "error": ""
   },
   "Linkedin (JobSpy)": {
    "fetched": 25,
-   "kept": 8,
+   "kept": 10,
    "error": "response status code 429 (blocked: use a proxy)"
   },
   "Naukri (JobSpy)": {
@@ -26,7 +26,7 @@
   },
   "Himalayas": {
    "fetched": 80,
-   "kept": 21,
+   "kept": 22,
    "error": ""
   },
   "Jobicy": {
@@ -45,8 +45,8 @@
    "error": ""
   },
   "Lever careers": {
-   "fetched": 562,
-   "kept": 0,
+   "fetched": 4376,
+   "kept": 5,
    "error": ""
   },
   "Greenhouse careers": {
@@ -81,12 +81,12 @@
   }
  },
  "rejected": {
-  "title not SEO/Data": 3231,
-  "older than 7 days": 160,
-  "location (not NCR / not India-remote)": 79,
+  "title not SEO/Data": 6898,
+  "location (not NCR / not India-remote)": 220,
+  "older than 7 days": 164,
   "salary below Rs 55k/month": 27,
-  "> 100 applicants": 5,
-  "asks > 5 yrs": 2
+  "asks > 5 yrs": 3,
+  "> 100 applicants": 3
  },
  "fx_usd": 92.96,
  "rules": {
