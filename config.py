@@ -9,7 +9,7 @@ TRACKS = {
     "science": ["data scientist", "data science", "machine learning scientist", "decision scientist",
                 "applied scientist", "ml scientist"],
     "seo": ["seo", "search engine", "aeo ", "geo specialist", "organic growth", "organic search",
-            "search specialist", "search analyst", "search marketing specialist"],
+            " search specialist", " search analyst", "search marketing specialist"],
     "data": ["data analyst", "business analyst", "web analyst", "digital analyst", "product analyst",
              "marketing analyst", "analytics analyst", "analytics specialist", "analytics executive",
              "analytics associate", "analytics manager", "bi analyst", "bi developer", "business intelligence",
@@ -30,7 +30,8 @@ EXCLUDE_TITLE = ["intern", "internship", "fresher", "trainee", "apprentice", "he
                  "part time", "part-time", "freelance", "commission", "unpaid", "teacher", "trainer", "tutor",
                  "faculty", "professor", "sap ", "salesforce", "servicenow", "workday", "data engineer",
                  "software engineer", "software developer", "web developer", "app developer", "php developer",
-                 "java developer", ".net developer", "devops", "full stack", "backend", "frontend"]
+                 "java developer", ".net developer", "speaker", "link building", "off-page", "off page",
+                 "outreach", "black hat", "annotat", "labell", "transcri", "devops", "full stack", "backend", "frontend"]
 
 # Skip these companies (your current employer, scam-ish agencies, etc.)  Whole-word match.
 EXCLUDE_COMPANIES = ["abp", "abp network", "abp news", "abp live"]
@@ -108,7 +109,7 @@ MEDIA_JD_WORDS = ["newsroom", "news publisher", "digital publisher", "publishing
 
 # ---------- Sources ----------
 # JobSpy = Indeed India, LinkedIn, Naukri, Google Jobs (public listings, small amounts, a few times a day)
-JOBSPY_SITES = ["indeed", "linkedin", "naukri", "google"]
+JOBSPY_SITES = ["naukri", "indeed", "linkedin"]   # google returned nothing from GitHub
 JOBSPY_TERMS = {
     "seo": ["SEO", "technical SEO", "SEO analyst"],
     "data": ["data analyst", "business analyst", "web analyst", "product analyst"],

@@ -322,6 +322,10 @@ def finalize(r, track):
         pay = monthly_inr(*r["salary"])
     if not pay:
         pay = salary_from_text(f"{r.get('exp_text') or ''} {text}")
+    # remote India roles sometimes report INR amounts tagged as USD -> undo the conversion
+    if pay and pay[1] > 600000 and "india" in f"{r['location']} {text[:400]}".lower() and r["salary"] \
+            and str(r["salary"][2] or "").upper() != "INR":
+        pay = monthly_inr(r["salary"][0], r["salary"][1], "INR", r["salary"][3])
     if pay and pay[1] < C.MIN_MONTHLY_INR:
         return reject("salary below Rs 55k/month")
     apps = applicants_count(r.get("applicants"))
