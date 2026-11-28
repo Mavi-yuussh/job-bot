@@ -2,7 +2,8 @@ name: Job hunt (every 3 hours)
 
 on:
   schedule:
-    - cron: "15 */3 * * *"   # every 3 hours
+    - cron: "35 1-17 * * *"     # every hour, 7:05 AM to 11:05 PM IST
+    - cron: "35 20,23 * * *"    # night: 2:05 AM and 5:05 AM IST
   workflow_dispatch: {}      # "Run workflow" button for a manual run
 
 permissions:
