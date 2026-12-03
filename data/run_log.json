@@ -1,26 +1,26 @@
 {
- "updated": "03 Dec 2026, 04:59 AM IST",
- "updated_iso": "2026-12-02T23:20:11.930256+00:00",
- "new_this_run": 40,
- "minutes": 9.7,
+ "updated": "04 Dec 2026, 02:17 AM IST",
+ "updated_iso": "2026-12-03T20:40:12.375064+00:00",
+ "new_this_run": 30,
+ "minutes": 7.7,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 356,
-   "kept": 36,
+   "fetched": 357,
+   "kept": 32,
    "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 360,
-   "kept": 9,
+   "fetched": 366,
+   "kept": 8,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 320,
-   "kept": 107,
-   "error": ""
+   "fetched": 125,
+   "kept": 39,
+   "error": "response status code 429 (blocked: use a proxy)"
   },
   "Himalayas": {
-   "fetched": 79,
+   "fetched": 80,
    "kept": 6,
    "error": ""
   },
@@ -35,22 +35,22 @@
    "error": ""
   },
   "Working Nomads": {
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0,
    "error": ""
   },
   "Lever careers": {
-   "fetched": 4511,
-   "kept": 3,
+   "fetched": 4800,
+   "kept": 5,
    "error": ""
   },
   "Greenhouse careers": {
-   "fetched": 1303,
+   "fetched": 1304,
    "kept": 0,
    "error": ""
   },
   "Ashby careers": {
-   "fetched": 457,
+   "fetched": 458,
    "kept": 0,
    "error": ""
   },
@@ -60,31 +60,30 @@
    "error": ""
   },
   "Recruitee careers": {
-   "fetched": 4,
+   "fetched": 5,
    "kept": 0,
    "error": ""
   },
   "SmartRecruiters careers": {
-   "fetched": 255,
+   "fetched": 257,
    "kept": 0,
    "error": ""
   },
   "Remotive": {
-   "fetched": 48,
+   "fetched": 45,
    "kept": 0,
    "error": ""
   }
  },
  "rejected": {
-  "title not SEO/Data": 7262,
-  "older than 7 days": 152,
+  "title not SEO/Data": 7484,
+  "older than 7 days": 156,
   "location (not NCR / not India-remote)": 128,
-  "salary below Rs 55k/month": 36,
-  "> 100 applicants": 27,
-  "asks > 5 yrs": 11,
-  "fresher / junior": 1
+  "salary below Rs 55k/month": 30,
+  "> 100 applicants": 14,
+  "asks > 5 yrs": 6
  },
- "fx_usd": 92.59,
+ "fx_usd": 93.08,
  "rules": {
   "min_monthly_inr": 55000,
   "max_min_exp": 5,
