@@ -1,31 +1,31 @@
 {
- "updated": "04 Dec 2026, 08:09 AM IST",
- "updated_iso": "2026-12-04T02:30:58.766512+00:00",
- "new_this_run": 34,
- "minutes": 8.9,
+ "updated": "04 Dec 2026, 05:13 PM IST",
+ "updated_iso": "2026-12-04T11:38:21.464730+00:00",
+ "new_this_run": 15,
+ "minutes": 5.6,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 357,
-   "kept": 33,
+   "fetched": 352,
+   "kept": 29,
    "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 367,
-   "kept": 6,
+   "fetched": 371,
+   "kept": 7,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 220,
-   "kept": 87,
+   "fetched": 25,
+   "kept": 16,
    "error": "response status code 429 (blocked: use a proxy)"
   },
   "Himalayas": {
    "fetched": 80,
-   "kept": 10,
+   "kept": 13,
    "error": ""
   },
   "Jobicy": {
-   "fetched": 87,
+   "fetched": 91,
    "kept": 0,
    "error": ""
   },
@@ -40,12 +40,12 @@
    "error": ""
   },
   "Lever careers": {
-   "fetched": 4800,
-   "kept": 5,
+   "fetched": 5423,
+   "kept": 7,
    "error": ""
   },
   "Greenhouse careers": {
-   "fetched": 1303,
+   "fetched": 1291,
    "kept": 0,
    "error": ""
   },
@@ -65,23 +65,22 @@
    "error": ""
   },
   "SmartRecruiters careers": {
-   "fetched": 257,
+   "fetched": 258,
    "kept": 0,
    "error": ""
   },
   "Remotive": {
-   "fetched": 45,
+   "fetched": 48,
    "kept": 0,
    "error": ""
   }
  },
  "rejected": {
-  "title not SEO/Data": 7517,
-  "older than 7 days": 159,
-  "location (not NCR / not India-remote)": 127,
-  "salary below Rs 55k/month": 26,
-  "> 100 applicants": 18,
-  "asks > 5 yrs": 4
+  "title not SEO/Data": 8088,
+  "older than 7 days": 156,
+  "location (not NCR / not India-remote)": 131,
+  "salary below Rs 55k/month": 23,
+  "asks > 5 yrs": 2
  },
  "fx_usd": 93.08,
  "rules": {
