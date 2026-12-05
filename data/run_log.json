@@ -1,22 +1,22 @@
 {
- "updated": "05 Dec 2026, 03:22 PM IST",
- "updated_iso": "2026-12-05T09:44:40.673381+00:00",
- "new_this_run": 19,
- "minutes": 7.6,
+ "updated": "06 Dec 2026, 12:33 AM IST",
+ "updated_iso": "2026-12-05T18:55:29.291023+00:00",
+ "new_this_run": 13,
+ "minutes": 8.4,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 348,
-   "kept": 37,
+   "fetched": 332,
+   "kept": 35,
    "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 366,
-   "kept": 6,
+   "fetched": 353,
+   "kept": 4,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 225,
-   "kept": 77,
+   "fetched": 215,
+   "kept": 68,
    "error": ""
   },
   "Himalayas": {
@@ -45,7 +45,7 @@
    "error": ""
   },
   "Greenhouse careers": {
-   "fetched": 1298,
+   "fetched": 1297,
    "kept": 0,
    "error": ""
   },
@@ -65,23 +65,23 @@
    "error": ""
   },
   "SmartRecruiters careers": {
-   "fetched": 256,
+   "fetched": 255,
    "kept": 0,
    "error": ""
   },
   "Remotive": {
-   "fetched": 48,
+   "fetched": 45,
    "kept": 0,
    "error": ""
   }
  },
  "rejected": {
-  "title not SEO/Data": 7787,
-  "older than 7 days": 159,
+  "title not SEO/Data": 7774,
+  "older than 7 days": 149,
   "location (not NCR / not India-remote)": 124,
-  "salary below Rs 55k/month": 19,
-  "asks > 5 yrs": 6,
-  "> 100 applicants": 2
+  "salary below Rs 55k/month": 20,
+  "> 100 applicants": 9,
+  "asks > 5 yrs": 8
  },
  "fx_usd": 93.07,
  "rules": {
