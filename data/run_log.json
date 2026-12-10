@@ -1,23 +1,23 @@
 {
- "updated": "10 Dec 2026, 02:33 PM IST",
- "updated_iso": "2026-12-10T08:58:29.375758+00:00",
- "new_this_run": 13,
- "minutes": 5.2,
+ "updated": "11 Dec 2026, 01:47 AM IST",
+ "updated_iso": "2026-12-10T20:08:46.844756+00:00",
+ "new_this_run": 38,
+ "minutes": 8.3,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 339,
-   "kept": 25,
+   "fetched": 344,
+   "kept": 21,
    "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 370,
-   "kept": 8,
+   "fetched": 372,
+   "kept": 11,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 20,
-   "kept": 18,
-   "error": "response status code 429 (blocked: use a proxy)"
+   "fetched": 185,
+   "kept": 85,
+   "error": ""
   },
   "Himalayas": {
    "fetched": 80,
@@ -25,7 +25,7 @@
    "error": ""
   },
   "Jobicy": {
-   "fetched": 99,
+   "fetched": 100,
    "kept": 1,
    "error": ""
   },
@@ -35,22 +35,22 @@
    "error": ""
   },
   "Working Nomads": {
-   "fetched": 23,
+   "fetched": 41,
    "kept": 0,
    "error": ""
   },
   "Lever careers": {
-   "fetched": 3896,
-   "kept": 8,
+   "fetched": 3892,
+   "kept": 6,
    "error": ""
   },
   "Greenhouse careers": {
-   "fetched": 1332,
+   "fetched": 1340,
    "kept": 0,
    "error": ""
   },
   "Ashby careers": {
-   "fetched": 463,
+   "fetched": 465,
    "kept": 0,
    "error": ""
   },
@@ -70,17 +70,18 @@
    "error": ""
   },
   "Remotive": {
-   "fetched": 39,
+   "fetched": 42,
    "kept": 0,
    "error": ""
   }
  },
  "rejected": {
-  "title not SEO/Data": 6455,
-  "location (not NCR / not India-remote)": 224,
-  "older than 7 days": 150,
-  "salary below Rs 55k/month": 34,
-  "asks > 5 yrs": 7
+  "title not SEO/Data": 6528,
+  "location (not NCR / not India-remote)": 239,
+  "older than 7 days": 143,
+  "salary below Rs 55k/month": 39,
+  "> 100 applicants": 19,
+  "asks > 5 yrs": 10
  },
  "fx_usd": 92.64,
  "rules": {
