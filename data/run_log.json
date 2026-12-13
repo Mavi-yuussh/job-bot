@@ -1,31 +1,31 @@
 {
- "updated": "12 Dec 2026, 04:17 PM IST",
- "updated_iso": "2026-12-12T10:42:07.709254+00:00",
- "new_this_run": 2,
- "minutes": 4.9,
+ "updated": "13 Dec 2026, 07:08 AM IST",
+ "updated_iso": "2026-12-13T01:30:27.564793+00:00",
+ "new_this_run": 54,
+ "minutes": 8.0,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 338,
+   "fetched": 335,
    "kept": 21,
    "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 361,
-   "kept": 8,
+   "fetched": 374,
+   "kept": 9,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 10,
-   "kept": 10,
-   "error": "response status code 429 (blocked: use a proxy)"
+   "fetched": 195,
+   "kept": 92,
+   "error": ""
   },
   "Himalayas": {
    "fetched": 80,
-   "kept": 7,
+   "kept": 9,
    "error": ""
   },
   "Jobicy": {
-   "fetched": 98,
+   "fetched": 96,
    "kept": 1,
    "error": ""
   },
@@ -35,12 +35,12 @@
    "error": ""
   },
   "Working Nomads": {
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0,
    "error": ""
   },
   "Lever careers": {
-   "fetched": 4164,
+   "fetched": 3889,
    "kept": 5,
    "error": ""
   },
@@ -76,13 +76,14 @@
   }
  },
  "rejected": {
-  "title not SEO/Data": 6717,
-  "location (not NCR / not India-remote)": 236,
-  "older than 7 days": 138,
-  "salary below Rs 55k/month": 38,
-  "asks > 5 yrs": 8
+  "title not SEO/Data": 6502,
+  "location (not NCR / not India-remote)": 218,
+  "older than 7 days": 140,
+  "salary below Rs 55k/month": 44,
+  "> 100 applicants": 17,
+  "asks > 5 yrs": 14
  },
- "fx_usd": 92.58,
+ "fx_usd": 92.55,
  "rules": {
   "min_monthly_inr": 55000,
   "max_min_exp": 5,
