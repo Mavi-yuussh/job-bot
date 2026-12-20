@@ -1,27 +1,27 @@
 {
- "updated": "20 Dec 2026, 12:38 PM IST",
- "updated_iso": "2026-12-20T07:01:25.147014+00:00",
- "new_this_run": 3,
- "minutes": 6.9,
+ "updated": "20 Dec 2026, 07:21 PM IST",
+ "updated_iso": "2026-12-20T13:43:59.886448+00:00",
+ "new_this_run": 6,
+ "minutes": 7.5,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 311,
-   "kept": 29,
+   "fetched": 250,
+   "kept": 19,
    "error": ""
   },
   "Indeed (JobSpy)": {
    "fetched": 353,
-   "kept": 5,
+   "kept": 4,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 230,
-   "kept": 101,
-   "error": ""
+   "fetched": 265,
+   "kept": 86,
+   "error": "response status code 429 (blocked: use a proxy)"
   },
   "Himalayas": {
    "fetched": 80,
-   "kept": 7,
+   "kept": 5,
    "error": ""
   },
   "Jobicy": {
@@ -30,7 +30,7 @@
    "error": ""
   },
   "RemoteOK": {
-   "fetched": 13,
+   "fetched": 14,
    "kept": 0,
    "error": ""
   },
@@ -40,8 +40,8 @@
    "error": ""
   },
   "Lever careers": {
-   "fetched": 4022,
-   "kept": 10,
+   "fetched": 439,
+   "kept": 0,
    "error": ""
   },
   "Greenhouse careers": {
@@ -70,18 +70,19 @@
    "error": ""
   },
   "Remotive": {
-   "fetched": 39,
+   "fetched": 42,
    "kept": 0,
    "error": ""
   }
  },
  "rejected": {
-  "title not SEO/Data": 6550,
-  "location (not NCR / not India-remote)": 192,
-  "older than 7 days": 163,
-  "salary below Rs 55k/month": 13,
-  "> 100 applicants": 6,
-  "asks > 5 yrs": 6
+  "title not SEO/Data": 3092,
+  "older than 7 days": 166,
+  "location (not NCR / not India-remote)": 77,
+  "salary below Rs 55k/month": 14,
+  "> 100 applicants": 7,
+  "asks > 5 yrs": 1,
+  "dead link": 1
  },
  "fx_usd": 92.67,
  "rules": {
