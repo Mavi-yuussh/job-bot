@@ -1,22 +1,22 @@
 {
- "updated": "22 Dec 2026, 09:45 PM IST",
- "updated_iso": "2026-12-22T16:06:50.201592+00:00",
- "new_this_run": 17,
- "minutes": 8.6,
+ "updated": "23 Dec 2026, 03:17 AM IST",
+ "updated_iso": "2026-12-22T21:39:52.663566+00:00",
+ "new_this_run": 8,
+ "minutes": 7.6,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 270,
-   "kept": 16,
+   "fetched": 272,
+   "kept": 15,
    "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 346,
-   "kept": 2,
+   "fetched": 345,
+   "kept": 5,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 260,
-   "kept": 90,
+   "fetched": 240,
+   "kept": 75,
    "error": ""
   },
   "Himalayas": {
@@ -40,17 +40,17 @@
    "error": ""
   },
   "Lever careers": {
-   "fetched": 4107,
-   "kept": 8,
+   "fetched": 3432,
+   "kept": 7,
    "error": ""
   },
   "Greenhouse careers": {
-   "fetched": 1252,
+   "fetched": 1253,
    "kept": 0,
    "error": ""
   },
   "Ashby careers": {
-   "fetched": 461,
+   "fetched": 460,
    "kept": 0,
    "error": ""
   },
@@ -76,13 +76,12 @@
   }
  },
  "rejected": {
-  "title not SEO/Data": 6653,
-  "location (not NCR / not India-remote)": 176,
-  "older than 7 days": 161,
-  "salary below Rs 55k/month": 37,
-  "> 100 applicants": 18,
-  "asks > 5 yrs": 7,
-  "fresher / junior": 1
+  "title not SEO/Data": 5996,
+  "location (not NCR / not India-remote)": 169,
+  "older than 7 days": 163,
+  "salary below Rs 55k/month": 35,
+  "> 100 applicants": 5,
+  "asks > 5 yrs": 5
  },
  "fx_usd": 92.5,
  "rules": {
