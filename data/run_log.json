@@ -1,22 +1,22 @@
 {
- "updated": "23 Dec 2026, 01:22 PM IST",
- "updated_iso": "2026-12-23T07:47:14.451862+00:00",
- "new_this_run": 10,
- "minutes": 5.7,
+ "updated": "23 Dec 2026, 09:37 PM IST",
+ "updated_iso": "2026-12-23T15:58:24.471968+00:00",
+ "new_this_run": 30,
+ "minutes": 9.2,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 0,
-   "kept": 0,
-   "error": "response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may b"
+   "fetched": 317,
+   "kept": 29,
+   "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 348,
+   "fetched": 356,
    "kept": 3,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 220,
-   "kept": 91,
+   "fetched": 310,
+   "kept": 97,
    "error": ""
   },
   "Himalayas": {
@@ -35,22 +35,22 @@
    "error": ""
   },
   "Working Nomads": {
-   "fetched": 39,
+   "fetched": 37,
    "kept": 0,
    "error": ""
   },
   "Lever careers": {
-   "fetched": 3646,
-   "kept": 8,
+   "fetched": 432,
+   "kept": 0,
    "error": ""
   },
   "Greenhouse careers": {
-   "fetched": 1239,
+   "fetched": 1238,
    "kept": 0,
    "error": ""
   },
   "Ashby careers": {
-   "fetched": 459,
+   "fetched": 458,
    "kept": 0,
    "error": ""
   },
@@ -60,28 +60,28 @@
    "error": ""
   },
   "Recruitee careers": {
-   "fetched": 1,
+   "fetched": 3,
    "kept": 0,
    "error": ""
   },
   "SmartRecruiters careers": {
-   "fetched": 230,
+   "fetched": 234,
    "kept": 0,
    "error": ""
   },
   "Remotive": {
-   "fetched": 39,
+   "fetched": 36,
    "kept": 0,
    "error": ""
   }
  },
  "rejected": {
-  "title not SEO/Data": 5971,
-  "location (not NCR / not India-remote)": 173,
-  "older than 7 days": 147,
-  "salary below Rs 55k/month": 14,
-  "> 100 applicants": 10,
-  "asks > 5 yrs": 3,
+  "title not SEO/Data": 3090,
+  "older than 7 days": 161,
+  "location (not NCR / not India-remote)": 95,
+  "salary below Rs 55k/month": 37,
+  "> 100 applicants": 11,
+  "asks > 5 yrs": 4,
   "fresher / junior": 1
  },
  "fx_usd": 92.82,
