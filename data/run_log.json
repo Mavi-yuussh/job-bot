@@ -1,22 +1,22 @@
 {
- "updated": "25 Dec 2026, 03:04 AM IST",
- "updated_iso": "2026-12-24T21:27:10.865385+00:00",
- "new_this_run": 8,
- "minutes": 6.9,
+ "updated": "25 Dec 2026, 06:11 AM IST",
+ "updated_iso": "2026-12-25T00:33:36.476554+00:00",
+ "new_this_run": 5,
+ "minutes": 8.2,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 0,
-   "kept": 0,
-   "error": "response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may b"
+   "fetched": 333,
+   "kept": 24,
+   "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 362,
+   "fetched": 361,
    "kept": 6,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 265,
-   "kept": 107,
+   "fetched": 315,
+   "kept": 114,
    "error": ""
   },
   "Himalayas": {
@@ -25,7 +25,7 @@
    "error": ""
   },
   "Jobicy": {
-   "fetched": 97,
+   "fetched": 99,
    "kept": 0,
    "error": ""
   },
@@ -76,14 +76,14 @@
   }
  },
  "rejected": {
-  "title not SEO/Data": 5794,
-  "location (not NCR / not India-remote)": 159,
-  "older than 7 days": 148,
-  "salary below Rs 55k/month": 16,
-  "asks > 5 yrs": 8,
-  "> 100 applicants": 8
+  "title not SEO/Data": 6076,
+  "location (not NCR / not India-remote)": 164,
+  "older than 7 days": 150,
+  "salary below Rs 55k/month": 38,
+  "asks > 5 yrs": 10,
+  "> 100 applicants": 5
  },
- "fx_usd": 92.91,
+ "fx_usd": 92.95,
  "rules": {
   "min_monthly_inr": 55000,
   "max_min_exp": 5,
