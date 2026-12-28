@@ -1,8 +1,8 @@
 {
- "updated": "28 Dec 2026, 02:33 AM IST",
- "updated_iso": "2026-12-27T20:57:49.717867+00:00",
- "new_this_run": 1,
- "minutes": 5.8,
+ "updated": "28 Dec 2026, 05:45 AM IST",
+ "updated_iso": "2026-12-28T00:08:37.079557+00:00",
+ "new_this_run": 5,
+ "minutes": 6.6,
  "sources": {
   "Naukri (JobSpy)": {
    "fetched": 216,
@@ -10,14 +10,14 @@
    "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 290,
+   "fetched": 289,
    "kept": 4,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 120,
-   "kept": 34,
-   "error": "response status code 429 (blocked: use a proxy)"
+   "fetched": 215,
+   "kept": 83,
+   "error": ""
   },
   "Himalayas": {
    "fetched": 80,
@@ -76,13 +76,15 @@
   }
  },
  "rejected": {
-  "title not SEO/Data": 5126,
-  "older than 7 days": 155,
-  "location (not NCR / not India-remote)": 83,
-  "salary below Rs 55k/month": 18,
+  "title not SEO/Data": 5148,
+  "older than 7 days": 153,
+  "location (not NCR / not India-remote)": 88,
+  "salary below Rs 55k/month": 19,
+  "> 100 applicants": 4,
+  "fresher / junior": 2,
   "asks > 5 yrs": 2
  },
- "fx_usd": 92.95,
+ "fx_usd": 93.0,
  "rules": {
   "min_monthly_inr": 55000,
   "max_min_exp": 5,
