@@ -1,22 +1,22 @@
 {
- "updated": "31 Dec 2026, 03:59 AM IST",
- "updated_iso": "2026-12-30T22:25:09.343902+00:00",
- "new_this_run": 5,
- "minutes": 4.8,
+ "updated": "31 Dec 2026, 06:49 AM IST",
+ "updated_iso": "2026-12-31T01:14:02.133015+00:00",
+ "new_this_run": 0,
+ "minutes": 5.0,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 310,
+   "fetched": 309,
    "kept": 14,
    "error": ""
   },
   "Indeed (JobSpy)": {
-   "fetched": 340,
-   "kept": 3,
+   "fetched": 337,
+   "kept": 2,
    "error": ""
   },
   "Linkedin (JobSpy)": {
-   "fetched": 20,
-   "kept": 15,
+   "fetched": 0,
+   "kept": 0,
    "error": "response status code 429 (blocked: use a proxy)"
   },
   "Himalayas": {
@@ -40,7 +40,7 @@
    "error": ""
   },
   "Lever careers": {
-   "fetched": 1360,
+   "fetched": 431,
    "kept": 0,
    "error": ""
   },
@@ -50,7 +50,7 @@
    "error": ""
   },
   "Ashby careers": {
-   "fetched": 457,
+   "fetched": 456,
    "kept": 0,
    "error": ""
   },
@@ -76,13 +76,13 @@
   }
  },
  "rejected": {
-  "title not SEO/Data": 3875,
-  "older than 7 days": 153,
-  "location (not NCR / not India-remote)": 103,
-  "salary below Rs 55k/month": 21,
+  "title not SEO/Data": 2970,
+  "older than 7 days": 148,
+  "location (not NCR / not India-remote)": 78,
+  "salary below Rs 55k/month": 23,
   "asks > 5 yrs": 1
  },
- "fx_usd": 93.63,
+ "fx_usd": 93.76,
  "rules": {
   "min_monthly_inr": 55000,
   "max_min_exp": 5,
