@@ -1,22 +1,22 @@
 {
- "updated": "02 Jan 2027, 07:02 AM IST",
- "updated_iso": "2027-01-02T01:27:31.100833+00:00",
- "new_this_run": 0,
- "minutes": 5.0,
+ "updated": "02 Jan 2027, 01:58 PM IST",
+ "updated_iso": "2027-01-02T08:24:40.809246+00:00",
+ "new_this_run": 2,
+ "minutes": 3.7,
  "sources": {
   "Naukri (JobSpy)": {
-   "fetched": 306,
-   "kept": 18,
-   "error": ""
+   "fetched": 50,
+   "kept": 7,
+   "error": "response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may b"
   },
   "Indeed (JobSpy)": {
-   "fetched": 304,
-   "kept": 1,
+   "fetched": 297,
+   "kept": 0,
    "error": ""
   },
   "Linkedin (JobSpy)": {
    "fetched": 10,
-   "kept": 7,
+   "kept": 9,
    "error": "response status code 429 (blocked: use a proxy)"
   },
   "Himalayas": {
@@ -45,7 +45,7 @@
    "error": ""
   },
   "Greenhouse careers": {
-   "fetched": 1226,
+   "fetched": 1224,
    "kept": 0,
    "error": ""
   },
@@ -76,10 +76,10 @@
   }
  },
  "rejected": {
-  "title not SEO/Data": 3954,
-  "older than 7 days": 163,
-  "location (not NCR / not India-remote)": 83,
-  "salary below Rs 55k/month": 28
+  "title not SEO/Data": 3750,
+  "older than 7 days": 161,
+  "location (not NCR / not India-remote)": 73,
+  "salary below Rs 55k/month": 16
  },
  "fx_usd": 93.67,
  "rules": {
